@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Our Sri Lanka community and learning emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e7f2e9"/><stop offset="1" stop-color="#cfe5d6"/></linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e6857"/><stop offset="1" stop-color="#17463f"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="114" height="114" rx="31" fill="url(#bg)"/>
+  <circle cx="60" cy="31" r="10" fill="#d8a94e"/>
+  <circle cx="37" cy="42" r="8" fill="#176b58"/>
+  <circle cx="83" cy="42" r="8" fill="#176b58"/>
+  <path d="M45 66c1-12 7-19 15-19s14 7 15 19" fill="none" stroke="#d8a94e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M22 70c1-10 6-16 15-16 5 0 9 2 12 7M98 70c-1-10-6-16-15-16-5 0-9 2-12 7" fill="none" stroke="#176b58" stroke-width="6" stroke-linecap="round"/>
+  <path d="M18 79c13-7 27-7 42 2 15-9 29-9 42-2v21c-14-7-28-7-42 2-14-9-28-9-42-2V79Z" fill="url(#book)"/>
+  <path d="M60 81v20M29 84c8-3 16-2 24 2M91 84c-8-3-16-2-24 2" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" opacity=".9"/>
+</svg>

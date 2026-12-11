@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chanuka-mindiw.github.io/our-sri-lanka/sitemap.xml
